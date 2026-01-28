@@ -1,0 +1,61 @@
+.btn{
+    display: inline-block;
+    background-color: darkblue;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    transition: .5s;
+    /* transform: translate(15px, 30px); */
+    /* animation: btn-move 3s infinite; */
+    /* animation-delay: 2s; */
+}
+
+.btn:hover{
+    background-color: purple;
+    opacity: .5;/*прозрачность 50%*/
+    /* transform: rotate(180deg); */
+    /* transform: scale(1.5); */
+    /* transform: scale(1.5,2); */
+    /* transform: scale(1.5,2) skew(15deg, 30deg); */
+    /* transform: scale(1.5,2) rotate(360deg) skew(15deg, 30deg); */
+    /* transform: translate(-10px,-20px); */
+}
+@keyframes btn-move{
+    0%{
+        transform: translate(0);
+    }
+    50%{
+        transform: translate(10px, 15px);
+        background-color: red;
+    }
+    75%{
+        transform: translate(10px, 15px) rotate(0deg);
+        
+    }
+    100%{
+        transform: translate(0) rotate(360deg);
+        
+    }
+
+}
+
+.search-line{
+    background-color: #eee;
+    padding: 15px;
+}
+.search-line-container{
+    position: relative;
+    max-width: 90%;
+    margin: auto;
+    display: flex;
+}
+.search-text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin: 0;
+    transform: translate(-50%, -50%);
+}
+.search-form{
+    margin-left: auto;
+}
