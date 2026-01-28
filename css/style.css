@@ -1,9 +1,15 @@
+:root {
+    --primary: darkblue;
+    --hover: purple;
+    --secondary-bg: #eee;
+}
+
 .btn{
     display: inline-block;
-    background-color: darkblue;
+    background-color: var(--primary);
     color: white;
     text-decoration: none;
-    padding: 10px;
+    padding: 0.7rem;
     transition: .5s;
     /* transform: translate(15px, 30px); */
     /* animation: btn-move 3s infinite; */
@@ -11,8 +17,8 @@
 }
 
 .btn:hover{
-    background-color: purple;
-    opacity: .5;/*прозрачность 50%*/
+    background-color: var(--hover);
+    opacity: .5;
     /* transform: rotate(180deg); */
     /* transform: scale(1.5); */
     /* transform: scale(1.5,2); */
@@ -40,8 +46,8 @@
 }
 
 .search-line{
-    background-color: #eee;
-    padding: 15px;
+    background-color: var(--secondary-bg);
+    padding: 1rem;
 }
 .search-line-container{
     position: relative;
@@ -58,4 +64,21 @@
 }
 .search-form{
     margin-left: auto;
+}
+
+@media screen and (max-width: 545px) {
+    .search-text{
+        position: unset;
+        transform: unset;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .search-line-container{
+        display: block;
+    }
+
+    .search-form, .search-form input{
+        width: 100%;
+    }
 }
